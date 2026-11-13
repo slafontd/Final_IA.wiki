@@ -191,7 +191,7 @@ La siguiente evidencia corresponde a la ejecución de las tres pruebas funcional
 
 **Figura 1. Pruebas funcionales del agente conversacional AIRE IA.**
 
-[INSERTAR AQUÍ LA CAPTURA DE PANTALLA DE LAS PRUEBAS]
+<img width="1917" height="700" alt="image" src="https://github.com/user-attachments/assets/31392d63-7bc7-41b1-bc9a-dbba3972cfca" />
 
 En la captura se observan las consultas realizadas, las respuestas del agente y el resultado de la recuperación documental.
 
